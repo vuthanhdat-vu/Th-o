@@ -81,3 +81,26 @@ export const LEGACY_MEMORY_COPY: Record<string, readonly [string, string] | unde
     'Cảm ơn chị vì luôn ở bên cạnh em. Chị không chỉ là chị gái, mà còn là người bạn thân nhất của em. Yêu chị! 💖',
   ],
 };
+
+export const PREVIOUS_MEMORY_MESSAGES: Record<string, string | undefined> = {
+  'mem-heart-1': 'Chúc mừng sinh nhật chị Thảo!',
+  'mem-heart-2': 'Em chọn tấm này vì chị cười rất tự nhiên.',
+  'mem-heart-3': 'Tuổi mới, em chúc chị luôn khỏe và vui.',
+  'mem-heart-4': 'Tấm này lên hình đẹp nên em để vào đây.',
+  'mem-heart-5': 'Chúc chị có một ngày sinh nhật thật vui.',
+  'mem-sky-1': 'Em để tấm này ở cảnh bầu trời.',
+  'mem-sky-2': 'Tấm này em thấy đẹp nên muốn lưu lại.',
+  'mem-sky-3': 'Lâu lâu mở lại mấy tấm này xem cũng vui.',
+  'mem-sky-4': 'Rảnh thì chị mở trang này xem lại nhé.',
+  'mem-sky-5': 'Chúc chị có thêm nhiều dịp đi chơi và chụp ảnh.',
+  'mem-water-1': 'Em gom mấy tấm đi chơi của chị vào trang này.',
+  'mem-water-2': 'Em thích khung cảnh trong tấm này.',
+  'mem-water-3': 'Tấm này cũng nằm trong số ảnh em thích.',
+  'mem-water-4': 'Em thích ánh sáng trong tấm này.',
+  'mem-water-5': 'Chúc những việc chị đang làm đều thuận lợi.',
+  'mem-cat-1': 'Em để mấy tấm cuối ở Đảo Mèo.',
+  'mem-cat-2': 'Em chọn tấm này để thêm một góc chụp khác.',
+  'mem-cat-3': 'Em thích cách chị phối đồ trong tấm này.',
+  'mem-cat-4': 'Chúc chị sớm có thêm một chuyến đi vui.',
+  'mem-cat-5': 'Em làm trang này để chúc mừng sinh nhật chị. Chúc chị tuổi mới nhiều sức khỏe và gặp nhiều chuyện vui nhé.',
+};
