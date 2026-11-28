@@ -82,25 +82,85 @@ export const LEGACY_MEMORY_COPY: Record<string, readonly [string, string] | unde
   ],
 };
 
-export const PREVIOUS_MEMORY_MESSAGES: Record<string, string | undefined> = {
-  'mem-heart-1': 'Chúc mừng sinh nhật chị Thảo!',
-  'mem-heart-2': 'Em chọn tấm này vì chị cười rất tự nhiên.',
-  'mem-heart-3': 'Tuổi mới, em chúc chị luôn khỏe và vui.',
-  'mem-heart-4': 'Tấm này lên hình đẹp nên em để vào đây.',
-  'mem-heart-5': 'Chúc chị có một ngày sinh nhật thật vui.',
-  'mem-sky-1': 'Em để tấm này ở cảnh bầu trời.',
-  'mem-sky-2': 'Tấm này em thấy đẹp nên muốn lưu lại.',
-  'mem-sky-3': 'Lâu lâu mở lại mấy tấm này xem cũng vui.',
-  'mem-sky-4': 'Rảnh thì chị mở trang này xem lại nhé.',
-  'mem-sky-5': 'Chúc chị có thêm nhiều dịp đi chơi và chụp ảnh.',
-  'mem-water-1': 'Em gom mấy tấm đi chơi của chị vào trang này.',
-  'mem-water-2': 'Em thích khung cảnh trong tấm này.',
-  'mem-water-3': 'Tấm này cũng nằm trong số ảnh em thích.',
-  'mem-water-4': 'Em thích ánh sáng trong tấm này.',
-  'mem-water-5': 'Chúc những việc chị đang làm đều thuận lợi.',
-  'mem-cat-1': 'Em để mấy tấm cuối ở Đảo Mèo.',
-  'mem-cat-2': 'Em chọn tấm này để thêm một góc chụp khác.',
-  'mem-cat-3': 'Em thích cách chị phối đồ trong tấm này.',
-  'mem-cat-4': 'Chúc chị sớm có thêm một chuyến đi vui.',
-  'mem-cat-5': 'Em làm trang này để chúc mừng sinh nhật chị. Chúc chị tuổi mới nhiều sức khỏe và gặp nhiều chuyện vui nhé.',
+export const PREVIOUS_MEMORY_MESSAGES: Record<string, readonly string[] | undefined> = {
+  'mem-heart-1': [
+    'Chúc mừng sinh nhật chị Thảo!',
+    'Chúc mừng sinh nhật chị Thảo! Chúc chị hôm nay ăn ngon, đi chơi vui và chụp được nhiều ảnh đẹp.',
+  ],
+  'mem-heart-2': [
+    'Em chọn tấm này vì chị cười rất tự nhiên.',
+    'Chúc chị tuổi mới luôn khỏe, ngủ ngon và có nhiều thời gian nghỉ ngơi.',
+  ],
+  'mem-heart-3': [
+    'Tuổi mới, em chúc chị luôn khỏe và vui.',
+    'Chúc công việc của chị năm nay thuận lợi, gặp đồng nghiệp dễ thương và ít hôm phải làm muộn.',
+  ],
+  'mem-heart-4': [
+    'Tấm này lên hình đẹp nên em để vào đây.',
+    'Chúc chị dành dụm đủ để mua món mình thích từ lâu.',
+  ],
+  'mem-heart-5': [
+    'Chúc chị có một ngày sinh nhật thật vui.',
+    'Chúc chị có thêm nhiều chuyến đi vui cùng những người chị quý.',
+  ],
+  'mem-sky-1': [
+    'Em để tấm này ở cảnh bầu trời.',
+    'Chúc chị năm nay thử được một điều mới mà chị vẫn muốn thử.',
+  ],
+  'mem-sky-2': [
+    'Tấm này em thấy đẹp nên muốn lưu lại.',
+    'Chúc chị gặp nhiều may mắn, nhất là lúc đang cần một chút may mắn nhất.',
+  ],
+  'mem-sky-3': [
+    'Lâu lâu mở lại mấy tấm này xem cũng vui.',
+    'Chúc chị có nhiều buổi cuối tuần rảnh để làm những gì mình thích.',
+  ],
+  'mem-sky-4': [
+    'Rảnh thì chị mở trang này xem lại nhé.',
+    'Chúc những kế hoạch chị đang ấp ủ sớm thành hiện thực.',
+  ],
+  'mem-sky-5': [
+    'Chúc chị có thêm nhiều dịp đi chơi và chụp ảnh.',
+    'Chúc chị lúc cần giúp đỡ luôn có người sẵn lòng giúp một tay.',
+  ],
+  'mem-water-1': [
+    'Em gom mấy tấm đi chơi của chị vào trang này.',
+    'Chúc chị tìm được thêm nhiều quán ngon để rủ mọi người đi ăn cùng.',
+  ],
+  'mem-water-2': [
+    'Em thích khung cảnh trong tấm này.',
+    'Chúc chị có thêm nhiều dịp về nhà ăn cơm và nói chuyện với cả nhà.',
+  ],
+  'mem-water-3': [
+    'Tấm này cũng nằm trong số ảnh em thích.',
+    'Chúc chị năm nay gặp được nhiều người bạn hợp tính.',
+  ],
+  'mem-water-4': [
+    'Em thích ánh sáng trong tấm này.',
+    'Chúc chị có đủ thời gian cho sở thích của mình, kể cả những tuần bận rộn.',
+  ],
+  'mem-water-5': [
+    'Chúc những việc chị đang làm đều thuận lợi.',
+    'Chúc chị tự tin với những quyết định của mình và thấy vui với lựa chọn đó.',
+  ],
+  'mem-cat-1': [
+    'Em để mấy tấm cuối ở Đảo Mèo.',
+    'Chúc những ngày bận của chị trôi qua nhẹ nhàng, về đến nhà là được thảnh thơi.',
+  ],
+  'mem-cat-2': [
+    'Em chọn tấm này để thêm một góc chụp khác.',
+    'Chúc chị sớm hoàn thành việc chị đã bỏ công làm bấy lâu.',
+  ],
+  'mem-cat-3': [
+    'Em thích cách chị phối đồ trong tấm này.',
+    'Chúc chị có thêm nhiều kỷ niệm vui để sau này mở ảnh ra xem lại.',
+  ],
+  'mem-cat-4': [
+    'Chúc chị sớm có thêm một chuyến đi vui.',
+    'Chúc tuổi mới của chị có nhiều tin vui bất ngờ.',
+  ],
+  'mem-cat-5': [
+    'Em làm trang này để chúc mừng sinh nhật chị. Chúc chị tuổi mới nhiều sức khỏe và gặp nhiều chuyện vui nhé.',
+    'Chúc chị Thảo có một năm bình an và thêm nhiều lý do để cười. Sinh nhật vui vẻ nhé chị!',
+  ],
 };

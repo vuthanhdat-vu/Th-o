@@ -73,7 +73,7 @@ function mergeWithDefaults(raw: Partial<LoveShowcaseData> | null | undefined): L
       const legacy = LEGACY_MEMORY_COPY[memory.id];
       const current = legacy && REALM_MEMORIES[realm].find((entry) => entry.id === memory.id);
       const hasDefaultMessage = memory.message === legacy?.[1] ||
-        memory.message === PREVIOUS_MEMORY_MESSAGES[memory.id];
+        PREVIOUS_MEMORY_MESSAGES[memory.id]?.includes(memory.message);
       return {
         ...memory,
         title: current && memory.title === legacy?.[0] ? current.title : memory.title,
