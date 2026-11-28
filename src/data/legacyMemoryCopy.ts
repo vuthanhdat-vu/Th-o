@@ -1,0 +1,83 @@
+// Match previous defaults exactly so saved custom text is retained.
+export const LEGACY_MEMORY_COPY: Record<string, readonly [string, string] | undefined> = {
+  'mem-heart-1': [
+    'Nụ Cười Rạng Rỡ Nhất',
+    'Chị luôn mang đến niềm vui cho mọi người bằng nụ cười ấm áp và chân thành nhất. Sinh nhật vui vẻ chị Thạch Thảo! 🎂',
+  ],
+  'mem-heart-2': [
+    'Khoảnh Khắc Đáng Nhớ',
+    'Mỗi khoảnh khắc bên chị đều đáng được lưu giữ, vì chị là người luôn biết cách biến mọi thứ trở nên đặc biệt.',
+  ],
+  'mem-heart-3': [
+    'Chị Là Ánh Sáng Của Gia Đình',
+    'Với gia đình, chị luôn là ngọn đèn soi sáng, là chỗ dựa vững chắc và là nguồn cảm hứng bất tận.',
+  ],
+  'mem-heart-4': [
+    'Xinh Đẹp & Tự Tin',
+    'Chị Thạch Thảo ơi, chị đẹp lắm! Chúc chị luôn tự tin tỏa sáng như vì sao đẹp nhất trên bầu trời. ✨',
+  ],
+  'mem-heart-5': [
+    'Happy Birthday Chị Yêu! 🎉',
+    'Chúc chị một ngày sinh nhật thật ý nghĩa, tràn đầy tiếng cười và hạnh phúc. Em yêu chị nhiều lắm! 💕',
+  ],
+  'mem-sky-1': [
+    'Bay Cao Với Ước Mơ',
+    'Chúc chị luôn bay cao với những ước mơ của mình, không gì có thể ngăn cản một người tuyệt vời như chị!',
+  ],
+  'mem-sky-2': [
+    'Tỏa Sáng Rực Rỡ',
+    'Giống như ánh hoàng hôn rực rỡ, chị luôn tỏa sáng bằng sự ấm áp và lòng nhân ái của mình.',
+  ],
+  'mem-sky-3': [
+    'Kỷ Niệm Tuyệt Đẹp',
+    'Những khoảnh khắc bên chị đẹp như bầu trời chiều tím, lung linh và đầy màu sắc.',
+  ],
+  'mem-sky-4': [
+    'Chị Thạch Thảo Xinh Xắn',
+    'Mỗi bức ảnh đều lưu giữ vẻ đẹp đặc biệt của chị — nụ cười tỏa nắng, ánh mắt lung linh.',
+  ],
+  'mem-sky-5': [
+    'Lời Chúc Từ Bầu Trời',
+    'Nếu có thể gửi lời chúc qua bầu trời, em sẽ viết: "Happy Birthday chị Thạch Thảo!" bằng những vì sao. 🌟',
+  ],
+  'mem-water-1': [
+    'Vẻ Đẹp Tựa Đại Dương',
+    'Tâm hồn chị sâu rộng và đẹp đẽ như đại dương, luôn bao dung và yêu thương mọi người xung quanh.',
+  ],
+  'mem-water-2': [
+    'Lấp Lánh Dưới Ánh Sáng',
+    'Chị luôn tỏa ra ánh sáng riêng, lấp lánh và rạng ngời dù ở bất cứ đâu, giống như ánh nắng xuyên qua mặt nước.',
+  ],
+  'mem-water-3': [
+    'Chúc Chị Mãi Hạnh Phúc',
+    'Em chúc chị luôn được bao quanh bởi yêu thương, hạnh phúc và những điều tốt đẹp nhất! 💎',
+  ],
+  'mem-water-4': [
+    'Mãi Xinh Đẹp',
+    'Chúc chị Thạch Thảo mãi mãi xinh đẹp, trẻ trung và rạng rỡ. Chị xứng đáng được yêu thương nhiều nhất!',
+  ],
+  'mem-water-5': [
+    'Biển Yêu Thương Dành Cho Chị',
+    'Tình yêu gia đình dành cho chị sâu rộng như đại dương, không bao giờ cạn và luôn ấm áp.',
+  ],
+  'mem-cat-1': [
+    'Đáng Yêu Như Mèo Con 🐱',
+    'Chị dễ thương lắm, đáng yêu không kém gì những chú mèo xinh xắn trên đảo mèo đâu nha!',
+  ],
+  'mem-cat-2': [
+    'Nụ Cười Ngọt Ngào',
+    'Nụ cười của chị ấm áp hơn cả ánh nắng chiều trên hòn đảo bình yên nhất.',
+  ],
+  'mem-cat-3': [
+    'Phong Cách Riêng Của Chị',
+    'Chị luôn có phong cách riêng thật ấn tượng và cuốn hút, khiến ai cũng phải ngưỡng mộ.',
+  ],
+  'mem-cat-4': [
+    'Tuổi Mới Thêm Rạng Ngời',
+    'Mỗi tuổi mới là một trang sách mới đầy phiêu lưu. Chúc chị viết nên những câu chuyện tuyệt vời nhất! 📖',
+  ],
+  'mem-cat-5': [
+    'Chị Là Báu Vật Của Em',
+    'Cảm ơn chị vì luôn ở bên cạnh em. Chị không chỉ là chị gái, mà còn là người bạn thân nhất của em. Yêu chị! 💖',
+  ],
+};

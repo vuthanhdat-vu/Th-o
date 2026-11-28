@@ -8,168 +8,148 @@ export const REALM_MEMORIES: Record<ShowcaseRealm, MemoryItem[]> = {
   heart: [
     {
       id: 'mem-heart-1',
-      title: 'Nụ Cười Rạng Rỡ Nhất',
+      title: 'Ảnh mở đầu',
       date: '2026-11-23',
-      message:
-        'Chị luôn mang đến niềm vui cho mọi người bằng nụ cười ấm áp và chân thành nhất. Sinh nhật vui vẻ chị Thạch Thảo! 🎂',
+      message: 'Chúc mừng sinh nhật chị Thảo!',
       imageUrl: img('1795440826714_255325728555809316_5800590543145803216_1c2bbf2039a005f9e523c2666c0ea381.jpg'),
     },
     {
       id: 'mem-heart-2',
-      title: 'Khoảnh Khắc Đáng Nhớ',
+      title: 'Một tấm em thích',
       date: '2026-11-23',
-      message:
-        'Mỗi khoảnh khắc bên chị đều đáng được lưu giữ, vì chị là người luôn biết cách biến mọi thứ trở nên đặc biệt.',
+      message: 'Em chọn tấm này vì chị cười rất tự nhiên.',
       imageUrl: img('1795440826743_255325728555809316_5800590543145803216_c6719ed289b4551b83e1fba8573a0f26.jpg'),
     },
     {
       id: 'mem-heart-3',
-      title: 'Chị Là Ánh Sáng Của Gia Đình',
+      title: 'Chúc chị khỏe',
       date: '2026-11-23',
-      message:
-        'Với gia đình, chị luôn là ngọn đèn soi sáng, là chỗ dựa vững chắc và là nguồn cảm hứng bất tận.',
+      message: 'Tuổi mới, em chúc chị luôn khỏe và vui.',
       imageUrl: img('1795440826762_255325728555809316_5800590543145803216_8d905977f55c2db89d3e9f0b3941965d.jpg'),
     },
     {
       id: 'mem-heart-4',
-      title: 'Xinh Đẹp & Tự Tin',
+      title: 'Một tấm chân dung',
       date: '2026-11-23',
-      message:
-        'Chị Thạch Thảo ơi, chị đẹp lắm! Chúc chị luôn tự tin tỏa sáng như vì sao đẹp nhất trên bầu trời. ✨',
+      message: 'Tấm này lên hình đẹp nên em để vào đây.',
       imageUrl: img('1795440826780_255325728555809316_5800590543145803216_1d0331e38583c730743e147d4a772063.jpg'),
     },
     {
       id: 'mem-heart-5',
-      title: 'Happy Birthday Chị Yêu! 🎉',
+      title: 'Sinh nhật vui vẻ',
       date: '2026-11-23',
-      message:
-        'Chúc chị một ngày sinh nhật thật ý nghĩa, tràn đầy tiếng cười và hạnh phúc. Em yêu chị nhiều lắm! 💕',
+      message: 'Chúc chị có một ngày sinh nhật thật vui.',
       imageUrl: img('1795440826794_255325728555809316_5800590543145803216_bb1f8a56723356ec598f07b543cb960d.jpg'),
     },
   ],
   sky: [
     {
       id: 'mem-sky-1',
-      title: 'Bay Cao Với Ước Mơ',
+      title: 'Ở cảnh bầu trời',
       date: '2026-11-23',
-      message:
-        'Chúc chị luôn bay cao với những ước mơ của mình, không gì có thể ngăn cản một người tuyệt vời như chị!',
+      message: 'Em để tấm này ở cảnh bầu trời.',
       imageUrl: img('1795440826809_255325728555809316_5800590543145803216_778805b5fd30e7b68fcec915b393bbf6.jpg'),
     },
     {
       id: 'mem-sky-2',
-      title: 'Tỏa Sáng Rực Rỡ',
+      title: 'Một tấm ảnh đẹp',
       date: '2026-11-23',
-      message:
-        'Giống như ánh hoàng hôn rực rỡ, chị luôn tỏa sáng bằng sự ấm áp và lòng nhân ái của mình.',
+      message: 'Tấm này em thấy đẹp nên muốn lưu lại.',
       imageUrl: img('1795440826822_255325728555809316_5800590543145803216_d042f22d860ccb5a6345d107c2e90236.jpg'),
     },
     {
       id: 'mem-sky-3',
-      title: 'Kỷ Niệm Tuyệt Đẹp',
+      title: 'Ảnh kỷ niệm',
       date: '2026-11-23',
-      message:
-        'Những khoảnh khắc bên chị đẹp như bầu trời chiều tím, lung linh và đầy màu sắc.',
+      message: 'Lâu lâu mở lại mấy tấm này xem cũng vui.',
       imageUrl: img('1795440826835_255325728555809316_5800590543145803216_f7b636d10c996e02246825c0e61f3677.jpg'),
     },
     {
       id: 'mem-sky-4',
-      title: 'Chị Thạch Thảo Xinh Xắn',
+      title: 'Gửi chị Thảo',
       date: '2026-11-23',
-      message:
-        'Mỗi bức ảnh đều lưu giữ vẻ đẹp đặc biệt của chị — nụ cười tỏa nắng, ánh mắt lung linh.',
+      message: 'Rảnh thì chị mở trang này xem lại nhé.',
       imageUrl: img('1795440826846_255325728555809316_5800590543145803216_5666fcf7b9e790c629a8d54b24eec850.jpg'),
     },
     {
       id: 'mem-sky-5',
-      title: 'Lời Chúc Từ Bầu Trời',
+      title: 'Một lời chúc',
       date: '2026-11-23',
-      message:
-        'Nếu có thể gửi lời chúc qua bầu trời, em sẽ viết: "Happy Birthday chị Thạch Thảo!" bằng những vì sao. 🌟',
+      message: 'Chúc chị có thêm nhiều dịp đi chơi và chụp ảnh.',
       imageUrl: img('1795440826857_255325728555809316_5800590543145803216_480eef4b0dadca245fae5be951fadcdb.jpg'),
     },
   ],
   underwater: [
     {
       id: 'mem-water-1',
-      title: 'Vẻ Đẹp Tựa Đại Dương',
+      title: 'Ảnh đi chơi',
       date: '2026-11-23',
-      message:
-        'Tâm hồn chị sâu rộng và đẹp đẽ như đại dương, luôn bao dung và yêu thương mọi người xung quanh.',
+      message: 'Em gom mấy tấm đi chơi của chị vào trang này.',
       imageUrl: img('1795440826867_255325728555809316_5800590543145803216_05555569d1324e238ef15fc9115ac101.jpg'),
     },
     {
       id: 'mem-water-2',
-      title: 'Lấp Lánh Dưới Ánh Sáng',
+      title: 'Ảnh ngoài trời',
       date: '2026-11-23',
-      message:
-        'Chị luôn tỏa ra ánh sáng riêng, lấp lánh và rạng ngời dù ở bất cứ đâu, giống như ánh nắng xuyên qua mặt nước.',
+      message: 'Em thích khung cảnh trong tấm này.',
       imageUrl: img('1795440826877_255325728555809316_5800590543145803216_798442bc39d64221d8d47eb7c8759607.jpg'),
     },
     {
       id: 'mem-water-3',
-      title: 'Chúc Chị Mãi Hạnh Phúc',
+      title: 'Một tấm nữa',
       date: '2026-11-23',
-      message:
-        'Em chúc chị luôn được bao quanh bởi yêu thương, hạnh phúc và những điều tốt đẹp nhất! 💎',
+      message: 'Tấm này cũng nằm trong số ảnh em thích.',
       imageUrl: img('1795440826887_255325728555809316_5800590543145803216_19c30b3917b42fcd18a5039592657006.jpg'),
     },
     {
       id: 'mem-water-4',
-      title: 'Mãi Xinh Đẹp',
+      title: 'Ảnh ở quán',
       date: '2026-11-23',
-      message:
-        'Chúc chị Thạch Thảo mãi mãi xinh đẹp, trẻ trung và rạng rỡ. Chị xứng đáng được yêu thương nhiều nhất!',
+      message: 'Em thích ánh sáng trong tấm này.',
       imageUrl: img('1795440826897_255325728555809316_5800590543145803216_b8e8a285a668d016005b9c68aa1b6b9a.jpg'),
     },
     {
       id: 'mem-water-5',
-      title: 'Biển Yêu Thương Dành Cho Chị',
+      title: 'Chúc chị vui',
       date: '2026-11-23',
-      message:
-        'Tình yêu gia đình dành cho chị sâu rộng như đại dương, không bao giờ cạn và luôn ấm áp.',
+      message: 'Chúc những việc chị đang làm đều thuận lợi.',
       imageUrl: img('1795440826907_255325728555809316_5800590543145803216_9979f2f722219deb26707b1fddcc8719.jpg'),
     },
   ],
   'cat-island': [
     {
       id: 'mem-cat-1',
-      title: 'Đáng Yêu Như Mèo Con 🐱',
+      title: 'Ảnh ở Đảo Mèo',
       date: '2026-11-23',
-      message:
-        'Chị dễ thương lắm, đáng yêu không kém gì những chú mèo xinh xắn trên đảo mèo đâu nha!',
+      message: 'Em để mấy tấm cuối ở Đảo Mèo.',
       imageUrl: img('1795440826917_255325728555809316_5800590543145803216_4a8fec60c64583d3e11ebedfbb8c8b48.jpg'),
     },
     {
       id: 'mem-cat-2',
-      title: 'Nụ Cười Ngọt Ngào',
+      title: 'Một góc chụp khác',
       date: '2026-11-23',
-      message:
-        'Nụ cười của chị ấm áp hơn cả ánh nắng chiều trên hòn đảo bình yên nhất.',
+      message: 'Em chọn tấm này để thêm một góc chụp khác.',
       imageUrl: img('1795440826927_255325728555809316_5800590543145803216_07387a360ae87b40ccfc41ca31ef17ca.jpg'),
     },
     {
       id: 'mem-cat-3',
-      title: 'Phong Cách Riêng Của Chị',
+      title: 'Ảnh chân dung',
       date: '2026-11-23',
-      message:
-        'Chị luôn có phong cách riêng thật ấn tượng và cuốn hút, khiến ai cũng phải ngưỡng mộ.',
+      message: 'Em thích cách chị phối đồ trong tấm này.',
       imageUrl: img('1795440826937_255325728555809316_5800590543145803216_dccb5e758a602a4e7c43d6d4286ba936.jpg'),
     },
     {
       id: 'mem-cat-4',
-      title: 'Tuổi Mới Thêm Rạng Ngời',
+      title: 'Thêm một tấm đi chơi',
       date: '2026-11-23',
-      message:
-        'Mỗi tuổi mới là một trang sách mới đầy phiêu lưu. Chúc chị viết nên những câu chuyện tuyệt vời nhất! 📖',
+      message: 'Chúc chị sớm có thêm một chuyến đi vui.',
       imageUrl: img('1795440826948_255325728555809316_5800590543145803216_00c98a063f29c7ba9f91cdc69daf5311.jpg'),
     },
     {
       id: 'mem-cat-5',
-      title: 'Chị Là Báu Vật Của Em',
+      title: 'Tấm cuối',
       date: '2026-11-23',
-      message:
-        'Cảm ơn chị vì luôn ở bên cạnh em. Chị không chỉ là chị gái, mà còn là người bạn thân nhất của em. Yêu chị! 💖',
+      message: 'Em làm trang này để chúc mừng sinh nhật chị. Chúc chị tuổi mới nhiều sức khỏe và gặp nhiều chuyện vui nhé.',
       imageUrl: img('1795440826957_255325728555809316_5800590543145803216_04f6452a3bdff609b5b9c9ef570a1a35.jpg'),
     },
   ],

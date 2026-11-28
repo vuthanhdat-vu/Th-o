@@ -1,5 +1,6 @@
 import type { LoveShowcaseData, MemoryItem } from '../types/showcase';
-import { DEFAULT_SHOWCASE_DATA } from '../data/defaults';
+import { DEFAULT_SHOWCASE_DATA, REALM_MEMORIES } from '../data/defaults';
+import { LEGACY_MEMORY_COPY } from '../data/legacyMemoryCopy';
 import { publicAssetUrl } from './publicAssetUrl';
 
 const DB_NAME = 'TwilightBirthdayShowcaseDB_v2';
@@ -67,13 +68,19 @@ function mergeWithDefaults(raw: Partial<LoveShowcaseData> | null | undefined): L
         : defaultRealmMemories['cat-island'],
   };
 
-  // Older saved profiles store default photos as root-relative URLs.
   for (const realm of Object.keys(mergedRealmMemories) as (keyof typeof mergedRealmMemories)[]) {
-    mergedRealmMemories[realm] = mergedRealmMemories[realm].map((memory) =>
-      memory.imageUrl?.startsWith('/assets/images/')
-        ? { ...memory, imageUrl: publicAssetUrl(memory.imageUrl.slice(1)) }
-        : memory,
-    );
+    mergedRealmMemories[realm] = mergedRealmMemories[realm].map((memory) => {
+      const legacy = LEGACY_MEMORY_COPY[memory.id];
+      const current = legacy && REALM_MEMORIES[realm].find((entry) => entry.id === memory.id);
+      return {
+        ...memory,
+        title: current && memory.title === legacy?.[0] ? current.title : memory.title,
+        message: current && memory.message === legacy?.[1] ? current.message : memory.message,
+        imageUrl: memory.imageUrl?.startsWith('/assets/images/')
+          ? publicAssetUrl(memory.imageUrl.slice(1))
+          : memory.imageUrl,
+      };
+    });
   }
 
   return {
