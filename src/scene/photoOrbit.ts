@@ -93,6 +93,7 @@ function createPhotoCanvasTexture(
 
   if (imageUrl) {
     const img = new Image();
+    img.fetchPriority = 'high';
     img.crossOrigin = 'anonymous';
     img.onload = () => {
       if (!ctx) return;

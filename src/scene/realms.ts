@@ -509,6 +509,17 @@ export function createShowcaseRealms(
   const mixers: THREE.AnimationMixer[] = [];
 
   const gltfLoader = new GLTFLoader();
+  const modelLoads: Record<ShowcaseRealm, (() => void)[]> = {
+    heart: [],
+    sky: [],
+    underwater: [],
+    'cat-island': [],
+  };
+  const queueModel = (realm: ShowcaseRealm, priority: boolean, ...args: Parameters<GLTFLoader['load']>) => {
+    const load = () => gltfLoader.load(...args);
+    if (priority) modelLoads[realm].unshift(load);
+    else modelLoads[realm].push(load);
+  };
   const textureLoader = new THREE.TextureLoader();
 
   // =========================================================================
@@ -951,7 +962,7 @@ export function createShowcaseRealms(
   const phoenixCarriers: PhoenixCarrierRig[] = [];
 
   // Asynchronously load phoenix_bird.glb and instantiate 5 graceful soaring phoenixes
-  gltfLoader.load(
+  queueModel('sky', true,
     publicAssetUrl('models/phoenix_bird.glb'),
     (gltf) => {
       const animClip = gltf.animations && gltf.animations.length > 0 ? gltf.animations[0] : null;
@@ -1337,7 +1348,7 @@ export function createShowcaseRealms(
     { x: 13.5, z: 2.0, scale: 0.052, rotY: -1.45, animSpeed: 0.96, animOffset: 2.8 },
   ];
 
-  gltfLoader.load(
+  queueModel('underwater', false,
     publicAssetUrl('models/coral_bomen_kappen_gezond.glb'),
     (gltf) => {
       // Pre-traverse master scene once to enable shadows
@@ -1400,7 +1411,7 @@ export function createShowcaseRealms(
     { x: 5.2, z: 5.2, scale: 0.13, rot: [-0.05, -1.3, 0.03] },
   ];
 
-  gltfLoader.load(
+  queueModel('underwater', false,
     publicAssetUrl('models/fan_coral_med.glb'),
     (gltf) => {
       gltf.scene.traverse((child) => {
@@ -1449,7 +1460,7 @@ export function createShowcaseRealms(
     { x: 3.6, z: 2.2, scale: 0.34, rotY: -1.4 },
   ];
 
-  gltfLoader.load(
+  queueModel('underwater', false,
     publicAssetUrl('models/coral_piece.glb'),
     (gltf) => {
       gltf.scene.traverse((child) => {
@@ -1496,7 +1507,7 @@ export function createShowcaseRealms(
     { x: 3.8, z: 4.2, scale: 1.05, rotY: 1.8 },
   ];
 
-  gltfLoader.load(
+  queueModel('underwater', false,
     publicAssetUrl('models/lowpoly_coral_pack.glb'),
     (gltf) => {
       gltf.scene.traverse((child) => {
@@ -1521,18 +1532,6 @@ export function createShowcaseRealms(
   );
 
   // 5. School of Tropical Reef Fish: Authentic animated-swimming-tropical-fish-school-loop
-  const fishDiffuseMaps = [
-    textureLoader.load(publicAssetUrl('models/animated-swimming-tropical-fish-school-loop/textures/gltf_embedded_0.png')),
-    textureLoader.load(publicAssetUrl('models/animated-swimming-tropical-fish-school-loop/textures/gltf_embedded_5.png')),
-    textureLoader.load(publicAssetUrl('models/animated-swimming-tropical-fish-school-loop/textures/gltf_embedded_9.png')),
-    textureLoader.load(publicAssetUrl('models/animated-swimming-tropical-fish-school-loop/textures/gltf_embedded_13.png')),
-  ];
-  fishDiffuseMaps.forEach((tex) => {
-    tex.colorSpace = THREE.SRGBColorSpace;
-    tex.flipY = false;
-    textures.push(tex);
-  });
-
   const fishSpecies = [
     { color: '#ff8442', emissive: '#ea580c', roughness: 0.35, metalness: 0.12 }, // Clownfish / Coral orange
     { color: '#facc15', emissive: '#ca8a04', roughness: 0.32, metalness: 0.15 }, // Yellow Tang canary gold
@@ -1540,9 +1539,20 @@ export function createShowcaseRealms(
     { color: '#f472b6', emissive: '#db2777', roughness: 0.38, metalness: 0.14 }, // Magenta Coral Fairy
   ];
 
-  gltfLoader.load(
-    publicAssetUrl('models/animated-swimming-tropical-fish-school-loop/source/School of fish.glb'),
+  queueModel('underwater', true,
+    publicAssetUrl('models/animated-swimming-tropical-fish-school-loop/source/fish-school.glb'),
     (gltf) => {
+      const fishDiffuseMaps = [
+        textureLoader.load(publicAssetUrl('models/animated-swimming-tropical-fish-school-loop/textures/gltf_embedded_0.png')),
+        textureLoader.load(publicAssetUrl('models/animated-swimming-tropical-fish-school-loop/textures/gltf_embedded_5.png')),
+        textureLoader.load(publicAssetUrl('models/animated-swimming-tropical-fish-school-loop/textures/gltf_embedded_9.png')),
+        textureLoader.load(publicAssetUrl('models/animated-swimming-tropical-fish-school-loop/textures/gltf_embedded_13.png')),
+      ];
+      fishDiffuseMaps.forEach((tex) => {
+        tex.colorSpace = THREE.SRGBColorSpace;
+        tex.flipY = false;
+        textures.push(tex);
+      });
       const fishScene = gltf.scene;
       loadedGroups.push(fishScene);
       // Scaled down to authentic tropical reef fish size (~25-45cm)
@@ -1801,7 +1811,7 @@ export function createShowcaseRealms(
   }> = [];
 
   // 1. Coconut Palm Trees (coconut_palm.glb) loaded onto Cat Island
-  gltfLoader.load(
+  queueModel('cat-island', false,
     publicAssetUrl('models/coconut_palm.glb'),
     (gltf) => {
       const palmTemplate = gltf.scene;
@@ -1841,7 +1851,7 @@ export function createShowcaseRealms(
   );
 
   // 2. Natural Coastal Grass and Reeds (grass.glb) loaded onto Cat Island
-  gltfLoader.load(
+  queueModel('cat-island', false,
     publicAssetUrl('models/grass.glb'),
     (gltf) => {
       const grassTemplate = gltf.scene;
@@ -2037,7 +2047,7 @@ export function createShowcaseRealms(
   }> = [];
 
   // 1. Load sitting_blue_cat.glb onto Cat Island (Front-left lawn & Back-left hill)
-  gltfLoader.load(
+  queueModel('cat-island', true,
     publicAssetUrl('models/sitting-catbritish-shorthair-blue-cat/source/sitting_blue_cat.glb'),
     (gltf) => {
       const blueCat = gltf.scene;
@@ -2081,7 +2091,7 @@ export function createShowcaseRealms(
   );
 
   // 2. Load cat.glb onto Cat Island (Front-center lawn, Far-left flank, Far-right flank)
-  gltfLoader.load(
+  queueModel('cat-island', true,
     publicAssetUrl('models/cat.glb'),
     (gltf) => {
       const modelCat = gltf.scene;
@@ -2143,7 +2153,7 @@ export function createShowcaseRealms(
   );
 
   // 3. Load blissa_cat.glb onto Cat Island (Front-right lawn, Back crest center, Back right slope)
-  gltfLoader.load(
+  queueModel('cat-island', true,
     publicAssetUrl('models/blissa_cat.glb'),
     (gltf) => {
       const blissa = gltf.scene;
@@ -2230,6 +2240,10 @@ export function createShowcaseRealms(
     ) => {
       // Frustum/Realm Visibility Culling to guarantee Draw Calls < 100 per scene
       if (currentRealm) {
+        const pendingModels = modelLoads[currentRealm];
+        for (const load of pendingModels) load();
+        pendingModels.length = 0;
+
         const isSubmerged = (cameraY !== undefined && cameraY < -2.2) || currentRealm === 'underwater';
         const isSky = (cameraY !== undefined && cameraY > 5.5) || currentRealm === 'sky';
         const isIsland = currentRealm === 'cat-island';
