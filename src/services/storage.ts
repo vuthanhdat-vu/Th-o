@@ -3,6 +3,8 @@ import { DEFAULT_SHOWCASE_DATA, REALM_MEMORIES } from '../data/defaults';
 import { LEGACY_MEMORY_COPY, PREVIOUS_MEMORY_MESSAGES } from '../data/legacyMemoryCopy';
 import { publicAssetUrl } from './publicAssetUrl';
 
+const PREVIOUS_BIRTHDAY_DATE = '2026-11-23';
+
 const DB_NAME = 'TwilightBirthdayShowcaseDB_v2';
 const DB_VERSION = 1;
 const STORE_PROFILE = 'profile';
@@ -76,6 +78,7 @@ function mergeWithDefaults(raw: Partial<LoveShowcaseData> | null | undefined): L
         PREVIOUS_MEMORY_MESSAGES[memory.id]?.includes(memory.message);
       return {
         ...memory,
+        date: current && memory.date === PREVIOUS_BIRTHDAY_DATE ? current.date : memory.date,
         title: current && memory.title === legacy?.[0] ? current.title : memory.title,
         message: current && hasDefaultMessage ? current.message : memory.message,
         imageUrl: memory.imageUrl?.startsWith('/assets/images/')
@@ -88,10 +91,18 @@ function mergeWithDefaults(raw: Partial<LoveShowcaseData> | null | undefined): L
   return {
     ...DEFAULT_SHOWCASE_DATA,
     ...raw,
+    startDate: raw.startDate === PREVIOUS_BIRTHDAY_DATE
+      ? DEFAULT_SHOWCASE_DATA.startDate
+      : raw.startDate ?? DEFAULT_SHOWCASE_DATA.startDate,
     memories: mergedRealmMemories.heart,
     realmMemories: mergedRealmMemories,
     milestones: Array.isArray(raw.milestones)
-      ? raw.milestones
+      ? raw.milestones.map((milestone) => {
+          const current = DEFAULT_SHOWCASE_DATA.milestones.find((entry) => entry.id === milestone.id);
+          return current && milestone.date === PREVIOUS_BIRTHDAY_DATE
+            ? { ...milestone, date: current.date }
+            : milestone;
+        })
       : structuredClone(DEFAULT_SHOWCASE_DATA.milestones),
     music: {
       ...DEFAULT_SHOWCASE_DATA.music,
